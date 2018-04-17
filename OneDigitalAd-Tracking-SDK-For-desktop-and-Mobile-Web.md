@@ -30,8 +30,6 @@
 ```
 
 ***
-
-
 ***
 ***
 
@@ -49,6 +47,10 @@ window.addEventListener('hashchange', function() {
 
 });
 ```
+***
+***
+***
+
 
 ### Event Tracking for Analytics
 Tracking Events is a very useful way to measure interactions your users make with your website content, which are not directly page views or downloads. Typically events are used to track clicks on elements in your pages such as menu, widgets, Flash elements, AJAX actions, or even actions within games or media content.
