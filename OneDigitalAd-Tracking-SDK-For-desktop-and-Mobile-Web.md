@@ -22,7 +22,7 @@
 
     <noscript>
       <div style="display:inline;">
-        <img height="1" width="1" alt="" src="//ssl.onedigitalad.com/pixel.gif?accountId=MYNTRA&amp;js=no" style="border-style:none;" />
+        <img height="1" width="1" alt="" src="//ssl.onedigitalad.com/pixel.gif?accountId=YOUR SITE ID&amp;js=no" style="border-style:none;" />
     </div>
 
     </noscript>
