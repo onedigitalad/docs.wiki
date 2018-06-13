@@ -12,7 +12,7 @@ To measure your Phonegap app with OneDigitalAd, you can include the default Java
           oda.type = 'text/javascript';
           oda.async = true;
           oda.defer = true;
-          oda.src = ('https:' == document.location.protocol ? 'https://ssl.onedigitalad.com/oa.js' : 'http://odas.onedigitalad.com/oa.js') ;
+          oda.src = 'https://ssl.onedigitalad.com/oa.js') ;
           var s = document.getElementsByTagName('script')[0];s.parentNode.insertBefore(oda, s);
         })();
     </script>
