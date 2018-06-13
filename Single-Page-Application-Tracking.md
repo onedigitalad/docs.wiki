@@ -11,6 +11,8 @@ window.addEventListener('hashchange', function() {
 });
 ```
 
+
+
 ## Resetting previously set custom variables
 If you have set any Custom Variables in scope “page”, you need to make sure to delete these custom variables again as they would be attributed to the new page view as well otherwise:
 
@@ -19,4 +21,10 @@ _odaq.push(['deleteCustomVariables', 'page']);
 _odaq.push(['trackPageView']);
 ```
 
+## Updating the referer
+Depending on whether you want to track the previous page as a referrer for the new page view, you should update the referrer URL by setting it to the previous page URL:
+```js
+_odaq.push(['setReferrerUrl', previousPageUrl]);
+_odaq.push(['trackPageView']);
+```
 
